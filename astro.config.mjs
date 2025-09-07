@@ -10,8 +10,8 @@ export default defineConfig({
   },
 
   //Deploy normal project
-  base: '/project-315/',
-  site: 'https://dominicnikolai.github.io/project-315/',
+  base: '/project-316/',
+  site: 'https://dominicnikolai.github.io/project-316/',
 
   //Deploy 20 Projects
   // base: '/20-projects-with-css/',
